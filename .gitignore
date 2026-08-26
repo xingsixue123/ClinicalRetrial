@@ -1,0 +1,59 @@
+
+# clinical trial data
+data/clinicaltrial/encodings/
+data/clinicaltrial/raw/
+data/clinicaltrial/xmls/
+
+# pubmed old
+/data/pubmed_old
+
+# disease data
+/data/disease/Disease_Database
+/data/disease/disease_risk_raw
+
+# drug bank data
+data/drugbank/raw
+data/drugbank/drugbank_test.py
+
+# faers data
+data/faers/entry_labels
+data/faers/out
+data/faers/raw
+data/faers/check.py
+data/faers/faers_test.py
+data/faers/embs
+data/faers/faers_utils.py
+
+# hetionet data
+data/hetionet/data_hetionet_processed
+data/hetionet/raw
+
+# wasted
+iqvia_dl_test/
+data/disease_risk_factor
+tools/rag/pubmed_search_tool_old.py
+data/pubmed/pubmed_encode_old.py
+data/pubmed/build_encodes.bash
+agents/kerui_old/
+agents/xing_old/
+utils/agent_utils_old.py
+
+# cache
+utils/biobert_cache/
+statistics/saves/
+statistics/figures/
+
+# results
+/results
+*.log
+*.txt
+*.out
+**/__pycache__/
+*.json
+*.csv
+*.pt
+*.db
+*.bin
+*.npy
+*.gz
+*.xml
