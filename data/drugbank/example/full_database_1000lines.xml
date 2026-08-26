@@ -1,0 +1,1000 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<drugbank xmlns="http://www.drugbank.ca" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.drugbank.ca http://www.drugbank.ca/docs/drugbank.xsd" version="5.1" exported-on="2024-03-14">
+<drug type="biotech" created="2005-06-13" updated="2024-01-02">
+  <drugbank-id primary="true">DB00001</drugbank-id>
+  <drugbank-id>BTD00024</drugbank-id>
+  <drugbank-id>BIOD00024</drugbank-id>
+  <name>Lepirudin</name>
+  <description>Lepirudin is a recombinant hirudin formed by 65 amino acids that acts as a highly specific and direct thrombin inhibitor.[L41539,L41569] Natural hirudin is an endogenous anticoagulant found in _Hirudo medicinalis_ leeches.[L41539] Lepirudin is produced in yeast cells and is identical to natural hirudin except for the absence of sulfate on the tyrosine residue at position 63 and the substitution of leucine for isoleucine at position 1 (N-terminal end).[A246609] &#13;
+&#13;
+Lepirudin is used as an anticoagulant in patients with heparin-induced thrombocytopenia (HIT), an immune reaction associated with a high risk of thromboembolic complications.[A3, L41539] HIT is caused by the expression of immunoglobulin G (IgG) antibodies that bind to the complex formed by heparin and platelet factor 4. This activates endothelial cells and platelets and enhances the formation of thrombi.[A246609] Bayer ceased the production of lepirudin (Refludan) effective May 31, 2012.[L41574]</description>
+  <cas-number>138068-37-8</cas-number>
+  <unii>Y43GF64R34</unii>
+  <state>solid</state>
+  <groups>
+    <group>approved</group>
+    <group>withdrawn</group>
+  </groups>
+  <general-references>
+    <articles>
+      <article>
+        <ref-id>A1</ref-id>
+        <pubmed-id>16244762</pubmed-id>
+        <citation>Smythe MA, Stephens JL, Koerber JM, Mattson JC: A comparison of lepirudin and argatroban outcomes. Clin Appl Thromb Hemost. 2005 Oct;11(4):371-4.</citation>
+      </article>
+      <article>
+        <ref-id>A2</ref-id>
+        <pubmed-id>16690967</pubmed-id>
+        <citation>Tardy B, Lecompte T, Boelhen F, Tardy-Poncet B, Elalamy I, Morange P, Gruel Y, Wolf M, Francois D, Racadot E, Camarasa P, Blouch MT, Nguyen F, Doubine S, Dutrillaux F, Alhenc-Gelas M, Martin-Toutain I, Bauters A, Ffrench P, de Maistre E, Grunebaum L, Mouton C, Huisse MG, Gouault-Heilmann M, Lucke V: Predictive factors for thrombosis and major bleeding in an observational study in 181 patients with heparin-induced thrombocytopenia treated with lepirudin. Blood. 2006 Sep 1;108(5):1492-6. Epub 2006 May 11.</citation>
+      </article>
+      <article>
+        <ref-id>A3</ref-id>
+        <pubmed-id>16241940</pubmed-id>
+        <citation>Lubenow N, Eichler P, Lietz T, Greinacher A: Lepirudin in patients with heparin-induced thrombocytopenia - results of the third prospective study (HAT-3) and a combined analysis of HAT-1, HAT-2, and HAT-3. J Thromb Haemost. 2005 Nov;3(11):2428-36.</citation>
+      </article>
+      <article>
+        <ref-id>A246609</ref-id>
+        <pubmed-id>19707378</pubmed-id>
+        <citation>Petros S: Lepirudin in the management of patients with heparin-induced thrombocytopenia. Biologics. 2008 Sep;2(3):481-90. doi: 10.2147/btt.s3415.</citation>
+      </article>
+      <article>
+        <ref-id>A246624</ref-id>
+        <pubmed-id>25294122</pubmed-id>
+        <citation>Chapin JC, Hajjar KA: Fibrinolysis and the control of blood coagulation. Blood Rev. 2015 Jan;29(1):17-24. doi: 10.1016/j.blre.2014.09.003. Epub 2014 Sep 16.</citation>
+      </article>
+    </articles>
+    <textbooks/>
+    <links>
+      <link>
+        <ref-id>L48</ref-id>
+        <title>Google books</title>
+        <url>http://books.google.com/books?id=iadLoXoQkWEC&amp;pg=PA440</url>
+      </link>
+      <link>
+        <ref-id>L41539</ref-id>
+        <title>Health Canada Approved Drug Products: Refludan (lepirudin) lyophilized powder for intravenous injection</title>
+        <url>https://pdf.hres.ca/dpd_pm/00004023.PDF</url>
+      </link>
+      <link>
+        <ref-id>L41544</ref-id>
+        <title>FDA Clinical Pharmacology and Biopharmaceutics Review: Refludan (lepirudin) lyophilized powder for intravenous injection</title>
+        <url>https://www.accessdata.fda.gov/drugsatfda_docs/nda/98/20807_Refludan_biopharmr.pdf</url>
+      </link>
+      <link>
+        <ref-id>L41569</ref-id>
+        <title>EMA Summary of Product Characteristics: Refludan (lepirudin) powder for intravenous injection or infusion</title>
+        <url>https://www.ema.europa.eu/en/documents/product-information/refludan-epar-product-information_en.pdf</url>
+      </link>
+      <link>
+        <ref-id>L41574</ref-id>
+        <title>Bayer HealthCare: Discontinuation of Refludan [lepirudin (rDNA) for injection]</title>
+        <url>https://www.hrsa.gov/sites/default/files/opa/programrequirements/manufacturerletters/2012/refludan05312012.pdf</url>
+      </link>
+    </links>
+    <attachments/>
+  </general-references>
+  <synthesis-reference>Recombinant hirudin expressed by using yeast secretary (China Patent No. CN1371994A, 2001). China National Intellectual Property Administration. https://patents.google.com/patent/CN1371994A/en</synthesis-reference>
+  <indication>Lepirudin is indicated for anticoagulation in adult patients with acute coronary syndromes (ACS) such as unstable angina and acute myocardial infarction without ST elevation. In patients with ACS, lepirudin is intended for use with [aspirin].[L41539] Lepirudin is also indicated for anticoagulation in patients with heparin-induced thrombocytopenia (HIT) and associated thromboembolic disease in order to prevent further thromboembolic complications.[L41539]</indication>
+  <pharmacodynamics>Lepirudin is a recombinant hirudin that acts as a highly specific thrombin inhibitor. Its activity is measured by anti-thrombin units (ATUs) that correspond to the amount of lepirudin required to neutralize a unit of the World Health Organization α-thrombin (89/588) standard. The activity of lepirudin is 16,000 ATU/mg.[L41539,L41569] A single molecule of lepirudin binds to a molecule of thrombin, blocking its thrombogenic activity. This drug increases activated partial thromboplastin time (aPTT)  and PT (INR) values in a dose-dependent manner, and its mode of action is independent of antithrombin III.[L41539,L41569] Platelet factor 4 does not inhibit lepirudin.[L41539,L41569]&#13;
+&#13;
+The pharmacodynamic effect of lepirudin was evaluated by measuring an increase in aPTT. No saturable effect was observed at the highest tested dose (0.5 mg/kg, IV bolus).[L41539] Thrombin time was considered an unsuitable routine test for lepirudin monitoring due to the high values detected (200 seconds) even at low doses.[L41539] The concomitant use of thrombolytic therapy and lepirudin is not recommended due to the high risk of bleeding that may be life-threatening. In patients with a risk of bleeding, a physician should weigh the risks of lepirudin administration against its benefits.  There is also an especially high risk of bleeding in patients who weigh less than 50 kg, and a lower dosage is required. Patients with renal impairment have a higher risk of hemorrhagic adverse events.[L41539]</pharmacodynamics>
+  <mechanism-of-action>Lepirudin is a direct thrombin inhibitor used as an anticoagulant in patients for whom heparin is contraindicated.[L41539,A3] Thrombin is a serine protease that participates in the blood-clotting cascade, and it is formed by the cleavage of pro-thrombin. Active thrombin cleaves fibrinogen and generates fibrin monomers that polymerize to form fibrin clots.[A246624]&#13;
+&#13;
+Lepirudin binds to the catalytic and substrate-binding sites of thrombin, forming a stable, irreversible and non-covalent complex.[A246609] This blocks the protease activity of thrombin and inhibits the coagulation process. Each molecule of lepirudin binds to a single molecule of thrombin,[L41539] and unlike [heparin], it is able to inhibit thrombin in both its clot-bound or free states.[A246609]</mechanism-of-action>
+  <toxicity>The acute toxicity of intravenous lepirudin was evaluated in mice (0.1-1000 mg/kg), rats (1-1000 mg/kg), and monkeys (1-100 mg/kg), and toxicity was not detected at the doses investigated.[L41539] The acute toxicity of lepirudin administered subcutaneously was also evaluated in mice (1-1250 mg/kg) and rats (1-500 mg/kg), and no toxicity was detected.[L41539] One rat (100 mg/kg) died of rapid blood loss after the subcutaneous administration of lepirudin. Reactions to local injections such as hemorrhages, hematomas and/or nodules were detected in mice and rats given subcutaneous doses of lepirudin equal or higher than 500 mg/kg and 10 mg/kg, respectively.[L41539] &#13;
+&#13;
+Chronic toxicity was evaluated in rats and monkeys given lepirudin for up to 3 months. Most of the effects observed were due to the antithrombotic action of lepirudin. After 3 months, hemosiderin deposits in the spleen and moderate sinus histiocytosis in the lymph node were observed in rats. In monkeys, external and internal hemorrhages and hematomas were detected.[L41539] Lepidurin was reported as not mutagenic.[L41539]&#13;
+&#13;
+Relative overdose may occur in patients with renal impairment, therefore, bolus dose and rate of infusion must be reduced in case of known or suspected renal insufficiency.[L41539] Excessively high activated partial thromboplastin time (aPTT) values suggest an overdose and a risk of bleeding. Lepirudin has no known antidote. In case of life-threatening bleeding and if excessive plasma levels of lepirudin are suspected: 1)stop the administration of lepirudin immediately, 2) determine aPTT and coagulation parameters, 3) determine hemoglobin, and prepare for a transfusion, 4) follow the treatment guidelines for patients with shock.[L41539] Hemofiltration or hemodialysis may be useful in case of overdose, based in single case reports and animal data.[L41539]</toxicity>
+  <metabolism>As a polypeptide, lepirudin is expected to be metabolized by the sequential cleavage of amino acids by kidney exoproteases, which have carboxypeptidase and dipeptidase-like activity.[L41539,L41544] The C-terminal cleavage of lepirudin aminoacids (aminoacids 1 to 65) produces four metabolites with anti-thrombotic activity: M1 (aminoacids 1 to 64), M2 (aminoacids 1 to 63), M3 (aminoacids 1 to 62), and M4 (aminoacids 1 to 61).[L41544]</metabolism>
+  <absorption>Lepirudin administered as a single intravenous bolus injection of 0.4 mg/kg in 9 healthy volunteers (male and female) resulted in a C&lt;sub&gt;max&lt;/sub&gt; of 2924 ng/mL, a t&lt;sub&gt;max&lt;/sub&gt; of 0.17 h and an AUC&lt;sub&gt;0-∞&lt;/sub&gt; of 2500 ng•h/mL.[L41539] When 0.1, 0.15 and 0.2 mg/kg of lepirudin was administered as a single intravenous infusion over 6 hours in healthy male volunteers, lepirudin had a corresponding C&lt;sub&gt;max&lt;/sub&gt; of 111, 203, and 2446 ng/mL and a corresponding AUC of 612, 1184, and 1446 ng•h/mL.[L41544] Bioavailability is 100% following injection. Also, it has been reported that following subcutaneous (sc) administration, the bioavailability of lepirudin is almost 100%.[A246609]</absorption>
+  <half-life>Lepirudin has an initial half-life of approximately 10 minutes, and in young healthy volunteers, it has a terminal half-time of 1.3 hours.[L41539] Lepirudin has a first-order elimination kinetic; plasma concentration increases proportionally as the lepirudin intravenous dose is increased. Elimination half-life values of up to 2 days were detected in patients with marked renal insufficiency (creatinine clearance &lt; 15 mL/min).[L41539]</half-life>
+  <protein-binding>In human plasma, the protein binding of lepirudin was approximately 3%.[L41539]</protein-binding>
+  <route-of-elimination>Lepirudin is mostly excreted through urine (48.3%). About 35% of lepirudin is excreted unchanged, while metabolites are found in a smaller proportion (2.5% of M1, 5.4% of M2, 3.9% of M3 and 1.6% of M4).[L41544]</route-of-elimination>
+  <volume-of-distribution>The volume of distribution of lepirudin at steady state was 12.2 L in healthy young subjects (n=18, 18-60 years), 18.7 L in healthy elderly subjects (n=10, 65-80 years), 18.0 L in renally impaired subjects (n=16, creatinine clearance &lt; 80 mL/min, and 32.1 L in heparin-induced thrombocytopenia patients (n=73).[L41539] The distribution of lepirudin is mainly restricted to extracellular fluids.[L41539]</volume-of-distribution>
+  <clearance>The clearance of lepirudin is proportional to the glomerular filtration rate. On average, lepirudin clearance was 164 mL/min in healthy young subjects (n=18, 18-60 years) and 25% lower in women than in men. In healthy elderly subjects (n=10, 65-80 years), clearance was 139 mL/min, about 20% lower than in younger patients.[L41539] This is possibly due to the lower creatinine clearance in elderly patients. In renally impaired subjects (n=16, creatinine clearance &lt; 80 mL/min), clearance was 61 mL/min, and in heparin-induced thrombocytopenia patients (n=73), it was 114 mL/min.[L41539]</clearance>
+  <classification>
+    <description/>
+    <direct-parent>Peptides</direct-parent>
+    <kingdom>Organic Compounds</kingdom>
+    <superclass>Organic Acids</superclass>
+    <class>Carboxylic Acids and Derivatives</class>
+    <subclass>Amino Acids, Peptides, and Analogues</subclass>
+  </classification>
+  <salts/>
+  <synonyms>
+    <synonym language="english" coder="">[Leu1, Thr2]-63-desulfohirudin</synonym>
+    <synonym language="english" coder="">Desulfatohirudin</synonym>
+    <synonym language="english" coder="">Hirudin variant-1</synonym>
+    <synonym language="english" coder="inn">Lepirudin</synonym>
+    <synonym language="english" coder="">Lepirudin recombinant</synonym>
+    <synonym language="english" coder="">R-hirudin</synonym>
+  </synonyms>
+  <products>
+    <product>
+      <name>Refludan</name>
+      <labeller>Bayer</labeller>
+      <ndc-id/>
+      <ndc-product-code>50419-150</ndc-product-code>
+      <dpd-id/>
+      <ema-product-code/>
+      <ema-ma-number/>
+      <started-marketing-on>1998-03-06</started-marketing-on>
+      <ended-marketing-on>2013-06-30</ended-marketing-on>
+      <dosage-form>Powder</dosage-form>
+      <strength>50 mg/1mL</strength>
+      <route>Intravenous</route>
+      <fda-application-number>NDA020807</fda-application-number>
+      <generic>false</generic>
+      <over-the-counter>false</over-the-counter>
+      <approved>true</approved>
+      <country>US</country>
+      <source>FDA NDC</source>
+    </product>
+    <product>
+      <name>Refludan</name>
+      <labeller>Bayer</labeller>
+      <ndc-id/>
+      <ndc-product-code/>
+      <dpd-id>02240996</dpd-id>
+      <ema-product-code/>
+      <ema-ma-number/>
+      <started-marketing-on>2000-01-31</started-marketing-on>
+      <ended-marketing-on>2013-07-26</ended-marketing-on>
+      <dosage-form>Powder, for solution</dosage-form>
+      <strength>50 mg / vial</strength>
+      <route>Intravenous</route>
+      <fda-application-number/>
+      <generic>false</generic>
+      <over-the-counter>false</over-the-counter>
+      <approved>true</approved>
+      <country>Canada</country>
+      <source>DPD</source>
+    </product>
+    <product>
+      <name>Refludan</name>
+      <labeller>Celgene Europe Limited</labeller>
+      <ndc-id/>
+      <ndc-product-code/>
+      <dpd-id/>
+      <ema-product-code>EMEA/H/C/000122</ema-product-code>
+      <ema-ma-number>EU/1/97/035/001</ema-ma-number>
+      <started-marketing-on>2016-09-08</started-marketing-on>
+      <ended-marketing-on>2012-07-27</ended-marketing-on>
+      <dosage-form>Injection, solution, concentrate</dosage-form>
+      <strength>50 mg</strength>
+      <route>Intravenous</route>
+      <fda-application-number/>
+      <generic>false</generic>
+      <over-the-counter>false</over-the-counter>
+      <approved>false</approved>
+      <country>EU</country>
+      <source>EMA</source>
+    </product>
+    <product>
+      <name>Refludan</name>
+      <labeller>Celgene Europe Limited</labeller>
+      <ndc-id/>
+      <ndc-product-code/>
+      <dpd-id/>
+      <ema-product-code>EMEA/H/C/000122</ema-product-code>
+      <ema-ma-number>EU/1/97/035/002</ema-ma-number>
+      <started-marketing-on>2016-09-08</started-marketing-on>
+      <ended-marketing-on>2012-07-27</ended-marketing-on>
+      <dosage-form>Injection, solution, concentrate</dosage-form>
+      <strength>50 mg</strength>
+      <route>Intravenous</route>
+      <fda-application-number/>
+      <generic>false</generic>
+      <over-the-counter>false</over-the-counter>
+      <approved>false</approved>
+      <country>EU</country>
+      <source>EMA</source>
+    </product>
+    <product>
+      <name>Refludan</name>
+      <labeller>Celgene Europe Limited</labeller>
+      <ndc-id/>
+      <ndc-product-code/>
+      <dpd-id/>
+      <ema-product-code>EMEA/H/C/000122</ema-product-code>
+      <ema-ma-number>EU/1/97/035/003</ema-ma-number>
+      <started-marketing-on>2016-09-08</started-marketing-on>
+      <ended-marketing-on>2012-07-27</ended-marketing-on>
+      <dosage-form>Injection, solution, concentrate</dosage-form>
+      <strength>20 mg</strength>
+      <route>Intravenous</route>
+      <fda-application-number/>
+      <generic>false</generic>
+      <over-the-counter>false</over-the-counter>
+      <approved>false</approved>
+      <country>EU</country>
+      <source>EMA</source>
+    </product>
+    <product>
+      <name>Refludan</name>
+      <labeller>Celgene Europe Limited</labeller>
+      <ndc-id/>
+      <ndc-product-code/>
+      <dpd-id/>
+      <ema-product-code>EMEA/H/C/000122</ema-product-code>
+      <ema-ma-number>EU/1/97/035/004</ema-ma-number>
+      <started-marketing-on>2016-09-08</started-marketing-on>
+      <ended-marketing-on>2012-07-27</ended-marketing-on>
+      <dosage-form>Injection, solution, concentrate</dosage-form>
+      <strength>20 mg</strength>
+      <route>Intravenous</route>
+      <fda-application-number/>
+      <generic>false</generic>
+      <over-the-counter>false</over-the-counter>
+      <approved>false</approved>
+      <country>EU</country>
+      <source>EMA</source>
+    </product>
+  </products>
+  <international-brands/>
+  <mixtures/>
+  <packagers>
+    <packager>
+      <name>Bayer Healthcare</name>
+      <url>http://www.bayerhealthcare.com</url>
+    </packager>
+    <packager>
+      <name>Berlex Labs</name>
+      <url>http://www.berlex.com</url>
+    </packager>
+  </packagers>
+  <manufacturers>
+    <manufacturer generic="false" url="">Bayer healthcare pharmaceuticals inc</manufacturer>
+  </manufacturers>
+  <prices>
+    <price>
+      <description>Refludan 50 mg vial</description>
+      <cost currency="USD">273.19</cost>
+      <unit>vial</unit>
+    </price>
+  </prices>
+  <categories>
+    <category>
+      <category>Amino Acids, Peptides, and Proteins</category>
+      <mesh-id>D000602</mesh-id>
+    </category>
+    <category>
+      <category>Anticoagulants</category>
+      <mesh-id>D000925</mesh-id>
+    </category>
+    <category>
+      <category>Antithrombin Proteins</category>
+      <mesh-id>D058833</mesh-id>
+    </category>
+    <category>
+      <category>Antithrombins</category>
+      <mesh-id>D000991</mesh-id>
+    </category>
+    <category>
+      <category>Blood and Blood Forming Organs</category>
+      <mesh-id/>
+    </category>
+    <category>
+      <category>Cardiovascular Agents</category>
+      <mesh-id>D002317</mesh-id>
+    </category>
+    <category>
+      <category>Enzyme Inhibitors</category>
+      <mesh-id>D004791</mesh-id>
+    </category>
+    <category>
+      <category>Fibrin Modulating Agents</category>
+      <mesh-id>D050299</mesh-id>
+    </category>
+    <category>
+      <category>Hematologic Agents</category>
+      <mesh-id>D006401</mesh-id>
+    </category>
+    <category>
+      <category>Peptides</category>
+      <mesh-id>D010455</mesh-id>
+    </category>
+    <category>
+      <category>Protease Inhibitors</category>
+      <mesh-id>D011480</mesh-id>
+    </category>
+    <category>
+      <category>Proteins</category>
+      <mesh-id>D011506</mesh-id>
+    </category>
+    <category>
+      <category>Serine Protease Inhibitors</category>
+      <mesh-id>D015842</mesh-id>
+    </category>
+    <category>
+      <category>Serpins</category>
+      <mesh-id>D015843</mesh-id>
+    </category>
+    <category>
+      <category>Thrombin Inhibitors</category>
+      <mesh-id/>
+    </category>
+  </categories>
+  <affected-organisms>
+    <affected-organism>Humans and other mammals</affected-organism>
+  </affected-organisms>
+  <dosages>
+    <dosage>
+      <form>Injection, powder, for suspension</form>
+      <route>Intravenous</route>
+      <strength>50 mg</strength>
+    </dosage>
+    <dosage>
+      <form>Injection, solution, concentrate</form>
+      <route>Intravenous</route>
+      <strength>20 mg</strength>
+    </dosage>
+    <dosage>
+      <form>Injection, solution, concentrate</form>
+      <route>Intravenous</route>
+      <strength>50 mg</strength>
+    </dosage>
+    <dosage>
+      <form>Powder</form>
+      <route>Intravenous</route>
+      <strength/>
+    </dosage>
+    <dosage>
+      <form>Powder</form>
+      <route>Intravenous</route>
+      <strength>50 mg/1mL</strength>
+    </dosage>
+    <dosage>
+      <form>Powder, for solution</form>
+      <route>Intravenous</route>
+      <strength>50 mg / vial</strength>
+    </dosage>
+  </dosages>
+  <atc-codes>
+    <atc-code code="B01AE02">
+      <level code="B01AE">Direct thrombin inhibitors</level>
+      <level code="B01A">ANTITHROMBOTIC AGENTS</level>
+      <level code="B01">ANTITHROMBOTIC AGENTS</level>
+      <level code="B">BLOOD AND BLOOD FORMING ORGANS</level>
+    </atc-code>
+  </atc-codes>
+  <ahfs-codes/>
+  <pdb-entries/>
+  <patents>
+    <patent>
+      <number>5180668</number>
+      <country>United States</country>
+      <approved>1993-01-19</approved>
+      <expires>2010-01-19</expires>
+      <pediatric-extension>false</pediatric-extension>
+    </patent>
+  </patents>
+  <food-interactions>
+    <food-interaction>Avoid herbs and supplements with anticoagulant/antiplatelet activity. Examples include chamomile, garlic, ginger, ginkgo and ginseng.</food-interaction>
+  </food-interactions>
+  <drug-interactions>
+    <drug-interaction>
+      <drugbank-id>DB06605</drugbank-id>
+      <name>Apixaban</name>
+      <description>Apixaban may increase the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB06695</drugbank-id>
+      <name>Dabigatran etexilate</name>
+      <description>Dabigatran etexilate may increase the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01254</drugbank-id>
+      <name>Dasatinib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Dasatinib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01609</drugbank-id>
+      <name>Deferasirox</name>
+      <description>The risk or severity of gastrointestinal bleeding can be increased when Lepirudin is combined with Deferasirox.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01586</drugbank-id>
+      <name>Ursodeoxycholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Ursodeoxycholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB02123</drugbank-id>
+      <name>Glycochenodeoxycholic Acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Glycochenodeoxycholic Acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB02659</drugbank-id>
+      <name>Cholic Acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Cholic Acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB02691</drugbank-id>
+      <name>Glycocholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Glycocholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB03619</drugbank-id>
+      <name>Deoxycholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Deoxycholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB04348</drugbank-id>
+      <name>Taurocholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Taurocholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB05990</drugbank-id>
+      <name>Obeticholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Obeticholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB06777</drugbank-id>
+      <name>Chenodeoxycholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Chenodeoxycholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08833</drugbank-id>
+      <name>Taurochenodeoxycholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Taurochenodeoxycholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08834</drugbank-id>
+      <name>Tauroursodeoxycholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Tauroursodeoxycholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08857</drugbank-id>
+      <name>Bamet-UD2</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Bamet-UD2.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB11622</drugbank-id>
+      <name>Dehydrocholic acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Dehydrocholic acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB11789</drugbank-id>
+      <name>Hyodeoxycholic Acid</name>
+      <description>The risk or severity of bleeding and bruising can be increased when Lepirudin is combined with Hyodeoxycholic Acid.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09075</drugbank-id>
+      <name>Edoxaban</name>
+      <description>The risk or severity of bleeding can be increased when Edoxaban is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09053</drugbank-id>
+      <name>Ibrutinib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Ibrutinib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08935</drugbank-id>
+      <name>Obinutuzumab</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Lepirudin is combined with Obinutuzumab.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB06228</drugbank-id>
+      <name>Rivaroxaban</name>
+      <description>Lepirudin may increase the anticoagulant activities of Rivaroxaban.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB06206</drugbank-id>
+      <name>Sugammadex</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Lepirudin is combined with Sugammadex.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09070</drugbank-id>
+      <name>Tibolone</name>
+      <description>Tibolone may increase the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00932</drugbank-id>
+      <name>Tipranavir</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Tipranavir is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00013</drugbank-id>
+      <name>Urokinase</name>
+      <description>Urokinase may increase the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00163</drugbank-id>
+      <name>Vitamin E</name>
+      <description>Vitamin E may increase the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09030</drugbank-id>
+      <name>Vorapaxar</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Vorapaxar is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01381</drugbank-id>
+      <name>Ginkgo biloba</name>
+      <description>Ginkgo biloba may increase the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01181</drugbank-id>
+      <name>Ifosfamide</name>
+      <description>The risk or severity of bleeding can be increased when Ifosfamide is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00468</drugbank-id>
+      <name>Quinine</name>
+      <description>The therapeutic efficacy of Lepirudin can be increased when used in combination with Quinine.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00908</drugbank-id>
+      <name>Quinidine</name>
+      <description>The therapeutic efficacy of Lepirudin can be increased when used in combination with Quinidine.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00675</drugbank-id>
+      <name>Tamoxifen</name>
+      <description>The risk or severity of bleeding can be increased when Tamoxifen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00539</drugbank-id>
+      <name>Toremifene</name>
+      <description>The risk or severity of bleeding can be increased when Toremifene is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00806</drugbank-id>
+      <name>Pentoxifylline</name>
+      <description>The therapeutic efficacy of Lepirudin can be increased when used in combination with Pentoxifylline.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00686</drugbank-id>
+      <name>Pentosan polysulfate</name>
+      <description>Pentosan polysulfate may increase the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00583</drugbank-id>
+      <name>Levocarnitine</name>
+      <description>The therapeutic efficacy of Lepirudin can be increased when used in combination with Levocarnitine.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00255</drugbank-id>
+      <name>Diethylstilbestrol</name>
+      <description>Diethylstilbestrol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00269</drugbank-id>
+      <name>Chlorotrianisene</name>
+      <description>Chlorotrianisene may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00286</drugbank-id>
+      <name>Conjugated estrogens</name>
+      <description>Conjugated estrogens may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01357</drugbank-id>
+      <name>Mestranol</name>
+      <description>The risk or severity of adverse effects can be increased when Mestranol is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB04574</drugbank-id>
+      <name>Estrone sulfate</name>
+      <description>Estrone sulfate may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB04575</drugbank-id>
+      <name>Quinestrol</name>
+      <description>Quinestrol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB07931</drugbank-id>
+      <name>Hexestrol</name>
+      <description>Hexestrol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09317</drugbank-id>
+      <name>Synthetic Conjugated Estrogens, A</name>
+      <description>Synthetic Conjugated Estrogens, A may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09318</drugbank-id>
+      <name>Synthetic Conjugated Estrogens, B</name>
+      <description>Synthetic Conjugated Estrogens, B may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09369</drugbank-id>
+      <name>Polyestradiol phosphate</name>
+      <description>Polyestradiol phosphate may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09381</drugbank-id>
+      <name>Esterified estrogens</name>
+      <description>Esterified estrogens may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB11478</drugbank-id>
+      <name>Zeranol</name>
+      <description>Zeranol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB11674</drugbank-id>
+      <name>Equol</name>
+      <description>Equol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB13143</drugbank-id>
+      <name>Methallenestril</name>
+      <description>Methallenestril may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB13386</drugbank-id>
+      <name>Epimestrol</name>
+      <description>Epimestrol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB13418</drugbank-id>
+      <name>Moxestrol</name>
+      <description>Moxestrol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB13952</drugbank-id>
+      <name>Estradiol acetate</name>
+      <description>Estradiol acetate may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB13953</drugbank-id>
+      <name>Estradiol benzoate</name>
+      <description>Estradiol benzoate may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB13954</drugbank-id>
+      <name>Estradiol cypionate</name>
+      <description>Estradiol cypionate may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB13956</drugbank-id>
+      <name>Estradiol valerate</name>
+      <description>Estradiol valerate may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB15334</drugbank-id>
+      <name>Biochanin A</name>
+      <description>Biochanin A may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB15335</drugbank-id>
+      <name>Formononetin</name>
+      <description>Formononetin may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB04573</drugbank-id>
+      <name>Estriol</name>
+      <description>Estriol may decrease the anticoagulant activities of Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09211</drugbank-id>
+      <name>Limaprost</name>
+      <description>The risk or severity of adverse effects can be increased when Limaprost is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00159</drugbank-id>
+      <name>Icosapent</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Icosapent is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00244</drugbank-id>
+      <name>Mesalazine</name>
+      <description>The risk or severity of bleeding can be increased when Mesalazine is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00328</drugbank-id>
+      <name>Indomethacin</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Indomethacin is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00461</drugbank-id>
+      <name>Nabumetone</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Nabumetone is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00465</drugbank-id>
+      <name>Ketorolac</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Ketorolac is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00469</drugbank-id>
+      <name>Tenoxicam</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Tenoxicam is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00482</drugbank-id>
+      <name>Celecoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Celecoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00500</drugbank-id>
+      <name>Tolmetin</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Tolmetin is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00533</drugbank-id>
+      <name>Rofecoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Rofecoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00554</drugbank-id>
+      <name>Piroxicam</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Piroxicam is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00573</drugbank-id>
+      <name>Fenoprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Fenoprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00580</drugbank-id>
+      <name>Valdecoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Valdecoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00586</drugbank-id>
+      <name>Diclofenac</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Diclofenac is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00605</drugbank-id>
+      <name>Sulindac</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Sulindac is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00712</drugbank-id>
+      <name>Flurbiprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Flurbiprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00749</drugbank-id>
+      <name>Etodolac</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Etodolac is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00784</drugbank-id>
+      <name>Mefenamic acid</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Mefenamic acid is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00788</drugbank-id>
+      <name>Naproxen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Naproxen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00795</drugbank-id>
+      <name>Sulfasalazine</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Sulfasalazine is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00812</drugbank-id>
+      <name>Phenylbutazone</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Phenylbutazone is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00814</drugbank-id>
+      <name>Meloxicam</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Meloxicam is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00821</drugbank-id>
+      <name>Carprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Carprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00861</drugbank-id>
+      <name>Diflunisal</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Diflunisal is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00936</drugbank-id>
+      <name>Salicylic acid</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Salicylic acid is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00939</drugbank-id>
+      <name>Meclofenamic acid</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Meclofenamic acid is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB00991</drugbank-id>
+      <name>Oxaprozin</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Oxaprozin is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01009</drugbank-id>
+      <name>Ketoprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Ketoprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01014</drugbank-id>
+      <name>Balsalazide</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Balsalazide is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01250</drugbank-id>
+      <name>Olsalazine</name>
+      <description>The risk or severity of bleeding can be increased when Olsalazine is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01283</drugbank-id>
+      <name>Lumiracoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Lumiracoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01397</drugbank-id>
+      <name>Magnesium salicylate</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Magnesium salicylate is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01399</drugbank-id>
+      <name>Salsalate</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Salsalate is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01401</drugbank-id>
+      <name>Choline magnesium trisalicylate</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Choline magnesium trisalicylate is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01419</drugbank-id>
+      <name>Antrafenine</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Antrafenine is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01424</drugbank-id>
+      <name>Aminophenazone</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Aminophenazone is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01435</drugbank-id>
+      <name>Antipyrine</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Antipyrine is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01600</drugbank-id>
+      <name>Tiaprofenic acid</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Tiaprofenic acid is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB01628</drugbank-id>
+      <name>Etoricoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Etoricoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB02224</drugbank-id>
+      <name>Taxifolin</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Taxifolin is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB03585</drugbank-id>
+      <name>Oxyphenbutazone</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Oxyphenbutazone is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB04725</drugbank-id>
+      <name>Licofelone</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Licofelone is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB04812</drugbank-id>
+      <name>Benoxaprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Benoxaprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB04828</drugbank-id>
+      <name>Zomepirac</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Zomepirac is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB05095</drugbank-id>
+      <name>Cimicoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Cimicoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB06725</drugbank-id>
+      <name>Lornoxicam</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Lornoxicam is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB06736</drugbank-id>
+      <name>Aceclofenac</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Aceclofenac is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB06737</drugbank-id>
+      <name>Zaltoprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Zaltoprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB07402</drugbank-id>
+      <name>Azapropazone</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Azapropazone is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08439</drugbank-id>
+      <name>Parecoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Parecoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08797</drugbank-id>
+      <name>Salicylamide</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Salicylamide is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08940</drugbank-id>
+      <name>Kebuzone</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Kebuzone is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08942</drugbank-id>
+      <name>Isoxicam</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Isoxicam is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08951</drugbank-id>
+      <name>Indoprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Indoprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08955</drugbank-id>
+      <name>Ibuproxam</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Ibuproxam is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08976</drugbank-id>
+      <name>Floctafenine</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Floctafenine is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08981</drugbank-id>
+      <name>Fenbufen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Fenbufen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08984</drugbank-id>
+      <name>Etofenamate</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Etofenamate is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB08991</drugbank-id>
+      <name>Epirizole</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Epirizole is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09084</drugbank-id>
+      <name>Benzydamine</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Benzydamine is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09214</drugbank-id>
+      <name>Dexketoprofen</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Dexketoprofen is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09215</drugbank-id>
+      <name>Droxicam</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Droxicam is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09216</drugbank-id>
+      <name>Tolfenamic acid</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Tolfenamic acid is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09217</drugbank-id>
+      <name>Firocoxib</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Firocoxib is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09218</drugbank-id>
+      <name>Clonixin</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Clonixin is combined with Lepirudin.</description>
+    </drug-interaction>
+    <drug-interaction>
+      <drugbank-id>DB09285</drugbank-id>
+      <name>Morniflumate</name>
+      <description>The risk or severity of bleeding and hemorrhage can be increased when Morniflumate is combined with Lepirudin.</description>
