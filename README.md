@@ -1,5 +1,8 @@
 # ClinicalReTrial: Clinical Trial Redesign with Self-Evolving Agents
-This repository contains python experiments for the paper "ClinicalReTrial: Clinical Trial Redesign with Self-Evolving Agents".
+[![EMNLP 2026 Findings](https://img.shields.io/badge/EMNLP%202026-Findings-blue.svg)](https://aclanthology.org/2026.findings-emnlp.772/)
+[![arXiv](https://img.shields.io/badge/arXiv-2601.00290-b31b1b.svg)](https://arxiv.org/abs/2601.00290)
+
+Code for the paper [ClinicalReTrial: Clinical Trial Redesign with Self-Evolving Agents](https://aclanthology.org/2026.findings-emnlp.772/) (Findings of EMNLP 2026).
 
 ## Abstract
 Clinical trials constitute a critical yet exceptionally challenging and costly stage of drug development ($2.6B per drug), where protocols are encoded as complex natural language documents, motivating the use of AI systems beyond manual analysis. Existing AI methods accurately predict trial failure, but do not provide actionable remedies. To fill this gap, this paper proposes ClinicalReTrial, a multi-agent system that formulates clinical trial optimization as an iterative redesign problem on textual protocols. Our method integrates failure diagnosis, safety-aware modifications, and candidate evaluation in a closed-loop, reward-driven optimization framework.
@@ -62,9 +65,37 @@ python agents_base/tools_use_example.py
 
 Once these steps are completed, your environment should be ready for running the agents and experiments.
 
-## 3. Check Tools and Initialize OpenAI
+## 4. Run ClinicalReTrial
 
 Run ClinicalReTrial Agent:
 ```bash
 python Retrial_Agent.py
+```
+
+## Citation
+
+```bibtex
+@inproceedings{xing-etal-2026-clinicalretrial,
+    title = "{C}linical{R}e{T}rial: Clinical Trial Redesign with Self-Evolving Agents",
+    author = "Xing, Sixue  and
+      Wu, Kerui  and
+      Xia, Xuanye  and
+      He, Haoyu  and
+      Jiang, Meng  and
+      Chen, Jintai  and
+      Fu, Tianfan",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.772/",
+    doi = "10.18653/2026.findings-emnlp.772",
+    pages = "16296--16330",
+    ISBN = "979-8-89176-462-0"
+}
 ```
